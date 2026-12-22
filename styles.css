@@ -56,7 +56,17 @@ img{max-width:100%;height:auto}
 /* Score */
 .score-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:4vw;align-items:start}
 .score-list>div{grid-template-columns:1.1fr 1.6fr 1fr 3.2rem}
-.score-list>div.score-act{display:block;padding:1.6rem .2rem .5rem;border-bottom:2px solid var(--ink);font:600 1.7rem/1 var(--serif)}
+.score-acts{border-top:2px solid var(--ink)}
+.score-act{border-bottom:1px solid rgba(0,0,0,.22)}
+.score-act summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:.9rem;padding:1.1rem .2rem;font:600 1.9rem/1 var(--serif)}
+.score-act summary::-webkit-details-marker{display:none}
+.score-act summary::before{content:"+";color:var(--blood);font-weight:700;width:1.1rem;text-align:center}
+.score-act[open] summary::before{content:"\2013"}
+.score-act summary::after{content:"Show the songs";margin-left:auto;font:700 .66rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#665f54}
+.score-act[open] summary::after{content:"Hide"}
+.score-act summary:hover{color:var(--blood)}
+.score-act .score-list{border-top:1px solid rgba(0,0,0,.22);margin:0 0 1.2rem}
+.score-act .score-list>div:last-child{border-bottom:0}
 .score-list>div.score-group{border-bottom-color:rgba(0,0,0,.08)}
 .score-note{grid-column:2/-1;font-style:italic;color:#5c564d}
 .section-paper .eyebrow{color:#7d6524}
